@@ -127,14 +127,6 @@ line-ending = "lf"
 "examples/**/*.py" = ["E402"]  # examples need dotenv/traceroot init before other imports
 "tests/**/*.py" = ["E501"]  # test lines often exceed 100 chars due to SQL/query strings
 
-[tool.ruff.lint.isort]
-known-first-party = ["db", "rest", "shared", "worker", "traceroot"]
-
-[tool.ruff.format]
-quote-style = "double"
-indent-style = "space"
-line-ending = "lf"
-
 [tool.mypy]
 python_version = "3.11"
 strict = false

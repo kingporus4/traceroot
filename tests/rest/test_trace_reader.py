@@ -291,7 +291,7 @@ class TestGetTraceSkeleton:
         assert captured["spans_parameters"] == {
             "project_id": "proj",
             "trace_id": "abc123",
-            "trace_start_time": datetime(2024, 1, 1),
+            "trace_start_time": "2024-01-01T00:00:00",
         }
 
         # Resulting span dict carries NO input/output keys, and passes the
@@ -447,7 +447,7 @@ class TestGetTraceSkeleton:
         assert captured["spans_parameters"] == {
             "project_id": "proj",
             "trace_id": "abc123",
-            "trace_start_time": datetime(2024, 1, 1, 20, 0),
+            "trace_start_time": "2024-01-01T20:00:00",
         }
 
 
